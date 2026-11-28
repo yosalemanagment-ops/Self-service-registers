@@ -326,7 +326,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -721,7 +721,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -1051,7 +1051,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -1438,7 +1438,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -1804,7 +1804,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -2100,7 +2100,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -2557,7 +2557,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -2916,7 +2916,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -3275,7 +3275,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -3648,7 +3648,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -4014,7 +4014,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -4394,7 +4394,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -4753,7 +4753,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -5119,7 +5119,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -5478,7 +5478,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -5850,7 +5850,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -6209,7 +6209,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -6596,7 +6596,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -6962,7 +6962,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -7258,7 +7258,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -7715,7 +7715,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -8074,7 +8074,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -8440,7 +8440,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -8834,7 +8834,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -9179,7 +9179,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -9559,7 +9559,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -9932,7 +9932,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -10305,7 +10305,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -10664,7 +10664,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -11037,7 +11037,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -11339,7 +11339,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -11789,7 +11789,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -12184,7 +12184,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -12514,7 +12514,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -12810,7 +12810,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -13190,7 +13190,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -13647,7 +13647,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -14013,7 +14013,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -14401,7 +14401,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -14731,7 +14731,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -15125,7 +15125,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -15484,7 +15484,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -15857,7 +15857,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -16230,7 +16230,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -16589,7 +16589,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -16962,7 +16962,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -17335,7 +17335,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -17708,7 +17708,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -18067,7 +18067,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -18376,7 +18376,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -18749,7 +18749,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -19122,7 +19122,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -19474,7 +19474,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -19698,7 +19698,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -20219,7 +20219,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
@@ -20585,7 +20585,7 @@
                 "name": "גלידה וניל אמריקאית",
                 "price": 10.00,
                 "active": true,
-                "onlyFor": "DineIn",
+                "onlyFor": null,
                 "allergens": null
               },
               {
