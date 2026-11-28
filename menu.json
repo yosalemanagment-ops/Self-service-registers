@@ -319,7 +319,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -714,7 +714,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -1044,7 +1044,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -1431,7 +1431,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -1797,7 +1797,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -2093,7 +2093,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -2550,7 +2550,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -2909,7 +2909,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -3268,7 +3268,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -3641,7 +3641,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -4007,7 +4007,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -4387,7 +4387,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -4746,7 +4746,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -5112,7 +5112,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -5471,7 +5471,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -5843,7 +5843,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -6202,7 +6202,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -6589,7 +6589,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -6955,7 +6955,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -7251,7 +7251,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -7708,7 +7708,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -8067,7 +8067,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -8433,7 +8433,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -8827,7 +8827,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -9172,7 +9172,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -9552,7 +9552,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -9925,7 +9925,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -10298,7 +10298,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -10657,7 +10657,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -11030,7 +11030,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -11332,7 +11332,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -11782,7 +11782,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -12177,7 +12177,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -12507,7 +12507,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -12803,7 +12803,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -13183,7 +13183,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -13640,7 +13640,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -14006,7 +14006,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -14394,7 +14394,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -14724,7 +14724,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -15118,7 +15118,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -15477,7 +15477,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -15850,7 +15850,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -16223,7 +16223,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -16582,7 +16582,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -16955,7 +16955,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -17328,7 +17328,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -17701,7 +17701,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -18060,7 +18060,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -18369,7 +18369,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -18742,7 +18742,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -19115,7 +19115,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -19467,7 +19467,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -19691,7 +19691,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -20212,7 +20212,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -20578,7 +20578,7 @@
           {
             "name": "גלידה או קצפת",
             "required": true,
-            "freeOnlyForDineIn": true,
+            "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
               {
@@ -22564,7 +22564,7 @@
         "groups": []
       },
       {
-        "name": "משקה אנרגיה בלו דיי",
+        "name": "משקה אנרגיה XL",
         "price": 8.00,
         "active": true,
         "soldOut": false,
@@ -22574,7 +22574,7 @@
         "groups": []
       },
       {
-        "name": "משקה אנרגיה XL",
+        "name": "משקה אנרגיה בלו דיי",
         "price": 8.00,
         "active": true,
         "soldOut": false,
