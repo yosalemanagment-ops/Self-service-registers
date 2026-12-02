@@ -385,7 +385,7 @@
             "freeChoiceOffered": true,
             "items": [
               {
-                "name": "רוטב שוקולד חלב",
+                "name": "רוטב שוקולד אגוזי לוז",
                 "price": 0.00,
                 "active": true,
                 "onlyFor": null,
@@ -6606,6 +6606,13 @@
             "freeChoiceOffered": true,
             "items": [
               {
+                "name": "רוטב שוקולד אגוזי לוז",
+                "price": 0.00,
+                "active": true,
+                "onlyFor": null,
+                "allergens": null
+              },
+              {
                 "name": "רוטב שוקולד לבן",
                 "price": 0.00,
                 "active": true,
@@ -12227,7 +12234,7 @@
             "freeChoiceOffered": true,
             "items": [
               {
-                "name": "רוטב שוקולד חלב",
+                "name": "רוטב שוקולד אגוזי לוז",
                 "price": 0.00,
                 "active": true,
                 "onlyFor": null,
@@ -14444,7 +14451,7 @@
             "freeChoiceOffered": true,
             "items": [
               {
-                "name": "רוטב שוקולד חלב",
+                "name": "רוטב שוקולד אגוזי לוז",
                 "price": 0.00,
                 "active": true,
                 "onlyFor": null,
@@ -18849,6 +18856,13 @@
             "freeChoiceOffered": true,
             "items": [
               {
+                "name": "רוטב שוקולד אגוזי לוז",
+                "price": 0.00,
+                "active": true,
+                "onlyFor": null,
+                "allergens": null
+              },
+              {
                 "name": "רוטב שוקולד לבן",
                 "price": 0.00,
                 "active": true,
@@ -21499,6 +21513,13 @@
             "freeChoiceOffered": true,
             "items": [
               {
+                "name": "רוטב שוקולד אגוזי לוז",
+                "price": 0.00,
+                "active": true,
+                "onlyFor": null,
+                "allergens": null
+              },
+              {
                 "name": "רוטב שוקולד לבן",
                 "price": 0.00,
                 "active": true,
@@ -21597,6 +21618,13 @@
             "freeChoiceOffered": true,
             "items": [
               {
+                "name": "רוטב שוקולד אגוזי לוז",
+                "price": 0.00,
+                "active": true,
+                "onlyFor": null,
+                "allergens": null
+              },
+              {
                 "name": "רוטב שוקולד לבן",
                 "price": 0.00,
                 "active": true,
@@ -21694,6 +21722,13 @@
             "freeOnlyForDineIn": false,
             "freeChoiceOffered": true,
             "items": [
+              {
+                "name": "רוטב שוקולד אגוזי לוז",
+                "price": 0.00,
+                "active": true,
+                "onlyFor": null,
+                "allergens": null
+              },
               {
                 "name": "רוטב שוקולד לבן",
                 "price": 0.00,
