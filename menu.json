@@ -18931,7 +18931,7 @@
       },
       {
         "name": "וופל דובאי",
-        "price": 42.00,
+        "price": 46.00,
         "active": true,
         "soldOut": false,
         "description": "וופל בזיגוג רוטב שוקולד אגוזי לוז, שוקולד חלב, שוקולד לבן, רוטב פיסטוק, שבבי פיסטוק וקדאיף",
@@ -23694,6 +23694,16 @@
         "active": true,
         "soldOut": false,
         "description": "שוקולד וחלב חם עם מרשמלו",
+        "allergens": null,
+        "mayContain": null,
+        "groups": []
+      },
+      {
+        "name": "שוקופלת",
+        "price": 22.00,
+        "active": true,
+        "soldOut": false,
+        "description": "שוקו מקופלות חלב חם וקצפת מעל",
         "allergens": null,
         "mayContain": null,
         "groups": []
